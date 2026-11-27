@@ -2041,7 +2041,7 @@ window.addEventListener("popstate", (event) => {
   render();
 });
 
-fetch("data/app-data.json?v=87fe55c80435")
+fetch("data/app-data.json?v=2bf3109c2759")
   .then((response) => {
     if (!response.ok) throw new Error("字典数据无法读取");
     return response.json();
